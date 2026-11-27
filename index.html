@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Babirum</title>
+  <style>
+    :root {
+      --bg: #FDF9F3;
+      --surface: #F1EDE8;
+      --surface-high: #E6E2DD;
+      --primary: #316342;
+      --primary-soft: #E1FFE5;
+      --tertiary: #6A572B;
+      --text: #1C1C19;
+      --muted: #414942;
+      --outline: #C1C9BF;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #FFFFFF;
+      border: 1px solid var(--outline);
+      border-radius: 18px;
+      padding: 2.2rem 2.4rem;
+      box-shadow: 0 4px 20px rgba(28, 28, 25, 0.05);
+    }
+    .badge {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+    h1 {
+      margin-top: 0;
+      color: var(--primary);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 2rem;
+      line-height: 1.25;
+    }
+    h2 {
+      color: var(--primary);
+      font-size: 1.3rem;
+      margin-top: 2rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--surface-high);
+    }
+    h3 {
+      color: var(--tertiary);
+      font-size: 1.08rem;
+      margin-top: 1.35rem;
+    }
+    p, li {
+      color: var(--text);
+    }
+    ul {
+      padding-left: 1.4rem;
+    }
+    li {
+      margin-bottom: 0.4rem;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--surface-high);
+      margin: 1.75rem 0;
+    }
+    code {
+      background: var(--surface);
+      color: var(--muted);
+      padding: 0.12rem 0.38rem;
+      border-radius: 5px;
+      font-size: 0.9em;
+    }
+    a {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      margin: 1rem 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--bg);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.65rem 0.8rem;
+      border-bottom: 1px solid var(--surface-high);
+      vertical-align: top;
+      font-size: 0.95rem;
+    }
+    th {
+      background: var(--surface);
+      color: var(--primary);
+      font-weight: 600;
+    }
+    footer {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--surface-high);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    @media (max-width: 600px) {
+      main { padding: 1.4rem 1.2rem; }
+      h1 { font-size: 1.6rem; }
+    }
+  </style>
+</head>
+<body id="top">
+  <main>
+    <span class="badge">Babirum · lv.pov.babirum</span>
+    <h1>Privacy Policy — Babirum</h1><p><strong>Last updated:</strong> 2026-11-22<br><strong>Effective date:</strong> 2026-11-22</p><p>Babirum ("we", "our", "us") is a self-hosted, local-first nursery monitoring application for households. This privacy policy describes what data Babirum processes, on whose behalf, where it is stored, who has access to it, and how to exercise your rights under the EU General Data Protection Regulation (GDPR) and the Google Play Store data-safety requirements.</p><p>Babirum is operated by the household administrator (the <strong>"operator"</strong>). End users are parents and caregivers (the <strong>"subjects"</strong>) of infants being monitored. There is no Babirum-owned backend, no first-party analytics, and no central account system. Every piece of processing happens either on the operator's own server in their home or via the explicitly enabled integrations listed below.</p><p>By installing or operating Babirum you acknowledge that the household administrator is the <strong>data controller</strong> under GDPR Article 4(7). If that is not your intent, do not install the app.</p><hr><h2>1. Data Controller and Contact</h2><ul><li><strong>Data controller:</strong> The household administrator who installs and configures Babirum on their own server. The developer of Babirum is not a data controller for end-user data.</li><li><strong>Operator contact:</strong> Configurable in the household dashboard under <strong>Settings &gt; Operator contact</strong>. If empty, the policy applies but no formal contact channel is published.</li><li><strong>DPO / supervisory authority:</strong> The supervisory authority of the operator's habitual residence applies. The Babirum developer is not a point of contact for data-subject requests concerning household data because the developer never receives that data.</li></ul><hr><h2>2. Data Babirum Processes</h2><p>Babirum processes four categories of data. The fourth category (FCM push token) is the only category that ever leaves the operator's network.</p><h3>2.1 Camera and audio data (stays on the operator's server)</h3><ul><li>RTSP video stream from a configured camera, processed locally.</li><li>Audio from the camera, processed locally.</li><li>Detector outputs (breathing rate, motion, crying events, occupancy state).</li><li>Reduced-resolution JPEG stills (only when external analysis is explicitly enabled — see §3).</li><li>10-second event clips retained on the local NVR (default retention 7 days).</li></ul><p>These data never leave the operator's network unless an explicitly enabled integration (§3) sends them. The Babirum developer does not have access to them.</p><h3>2.2 Configuration and credentials (stays on the operator's server)</h3><ul><li>Operator-configured values: camera URL, detector thresholds, integration endpoints.</li><li>Paired-device tokens for the mobile app.</li><li>WireGuard configuration if remote access is enabled.</li><li>API keys for external integrations, stored mode-0600 in <code>secrets/llm_api_key</code> and mounted at <code>/run/secrets/llm_api_key</code>.</li></ul><h3>2.3 Push notifications (sent to Google / Firebase)</h3><ul><li>A single Firebase Cloud Messaging (FCM) device token, used solely to deliver safety alerts (crying, hazard detection, position change) to the paired mobile app.</li><li>The token is device-specific, is not linked to a name, email, or account, and is not used for advertising, analytics, or cross-app tracking.</li><li>The token is revoked by uninstalling the app or revoking the paired device in the dashboard.</li></ul><p><strong>No other data is sent to Firebase or Google.</strong> No advertising ID (GAID) is collected. No Google Analytics SDK is bundled. No Google Play Services other than FCM are linked.</p><h3>2.4 Care tracking, baby profile, and notification snapshots (local only)</h3><ul><li><strong>Infant profile details:</strong> Name or nickname, biological sex, and birth date/age used for WHO growth standards calculations.</li><li><strong>Care logs:</strong> Feeding sessions (nursing side/duration, bottle volume), diaper changes (wet, dirty, consistency notes), out-of-crib nap timers, and weight measurements.</li><li><strong>Notification snapshots:</strong> Warning and danger alerts may include a camera snapshot frame. Snapshots are loaded directly from the operator's local server over LAN or secure WireGuard tunnel. Users can disable camera images in notifications at any time via <strong>Settings &gt; Notification snapshots</strong>.</li></ul><p>All care logs and baby profile entries remain strictly on the local device (and local household server when paired). No care data is ever uploaded to any developer server, third-party analytics provider, or ad network.</p><h3>2.5 Ad-Hoc Dual-Phone P2P Mode and On-Device Edge AI (local &amp; peer-to-peer only)</h3><ul><li><strong>Direct device-to-device streaming:</strong> When a user operates one Android phone as a <strong>Crib Camera</strong> and a second Android phone as a <strong>Monitor</strong> (Ad-Hoc P2P Mode), all video and audio streams travel directly between the two phones over an end-to-end encrypted WebRTC DTLS-SRTP connection pinned to the SHA-256 fingerprint of the camera phone's certificate.</li><li><strong>Zero central media relay:</strong> When the two phones are on different networks, a stateless WebSocket signaling coordinator (<code>wss://</code>) helps exchange encrypted connection parameters. The signaling payload is encrypted on-device with AES-256-GCM using a 256-bit key exchanged out-of-band via QR code or local mDNS. The signaling server rejects media frames (<code>media_relay: false</code>) and never sees, decrypts, or stores any video, audio, or images.</li><li><strong>On-device Edge AI:</strong> Pose estimation, airway occlusion checks, chest optical-flow breathing estimation, audio cry classification, and optional Android AICore (Gemini Nano) scene descriptions run 100% locally in RAM on the capturing phone using bundled quantized models (<code>assets/models/</code>). No camera frames or audio samples are uploaded to the cloud in Ad-Hoc mode.</li></ul><h3>2.6 Wear OS Smartwatch Companion (local Bluetooth &amp; Wi-Fi relay)</h3><ul><li>When a Wear OS smartwatch is paired to the Monitor phone, live status metrics and AI-cropped WebP video frames (<code>240x240</code> over Bluetooth or <code>360x360</code> over local Wi-Fi) are relayed directly between the phone and watch via Android Wearable <code>ChannelClient</code> / <code>MessageClient</code>. No watch data is sent to external servers.</li></ul><hr><h2>3. Optional External Integrations (opt-in, off by default)</h2><p>The following are <strong>off</strong> until the operator explicitly enables them. When off, no data is transmitted to the corresponding service.</p><h3>3.1 External scene analysis (LLM)</h3><p>When the operator runs <code>scripts/configure-llm.sh enable</code> and confirms frame-sharing acknowledgement, Babirum sends:</p><ul><li>A reduced-resolution JPEG still of the monitored area at the configured cadence (default: one frame per minute, max 250 requests per 24 hours).</li><li>No audio. No continuous video. No prior events. No names. No API credentials. No WireGuard configuration. No household account data.</li></ul><p>What happens to those frames is governed by the chosen provider's own terms, retention, and privacy policy. The provider is the operator's choice and the operator's responsibility. Babirum warns at 80% of the rolling quota and stops at exhaustion. On provider unavailability, Babirum continues with the configured local fallback and does not retry excessively.</p><p>To stop external calls: <code>scripts/configure-llm.sh disable</code> — or delete <code>secrets/llm_api_key</code>. The API key is never logged, never sent in error reports, and never leaves the operator's server.</p><h3>3.2 Home Assistant integration (opt-in, MQTT)</h3><p>If enabled, detector state is published over local MQTT. No data leaves the household LAN.</p><h3>3.3 Cloudflare Tunnel for remote caregiver access (opt-in)</h3><p>If enabled, an outbound tunnel to Cloudflare is established from the operator's server. The optional family-view tunnel is separately restricted to the silent current-frame page and cannot reach audio, history, controls, or API credentials. Cloudflare's own privacy policy applies to traffic that transits their network.</p><hr><h2>4. Legal Bases under GDPR</h2><div class="table-wrap"><table><thead><tr><th>Processing</th><th>Article 6 basis</th><th>Notes</th></tr></thead><tbody><tr><td>Local camera / audio processing on the operator's server</td><td>Legitimate interest (Art. 6(1)(f)) — household safety and childcare by the data controller</td><td>The operator is the controller; no third-party recipient.</td></tr><tr><td>Local NVR event retention</td><td>Legitimate interest (Art. 6(1)(f))</td><td>Default 7-day retention is configurable.</td></tr><tr><td>FCM push token delivery</td><td>Performance of a service the subject has requested (Art. 6(1)(b)) — delivering safety alerts the caregiver subscribed to</td><td>Token is the minimum necessary; revocable on uninstall.</td></tr><tr><td>External LLM scene analysis (opt-in)</td><td>Consent (Art. 6(1)(a))</td><td>Operator confirms in the dashboard before enabling.</td></tr><tr><td>Cloudflare Tunnel (opt-in)</td><td>Consent (Art. 6(1)(a))</td><td>Operator enables explicitly; traffic is end-to-end encrypted over the tunnel.</td></tr><tr><td>Home Assistant MQTT (opt-in)</td><td>Legitimate interest (Art. 6(1)(f)) — household automation</td><td>Local LAN only.</td></tr></tbody></table></div><hr><h2>5. Children's Data</h2><p>Babirum is <strong>operated by adults</strong> and monitors <strong>infants under the care of those adults</strong>. Babirum does not collect data directly from children. The operator is responsible for ensuring that all subjects (caregivers, infants, household members) have consented to monitoring where required by local law.</p><p>Google Play's <strong>target audience</strong> is set to <strong>18 and older</strong>. The app is <strong>not</strong> directed at children. COPPA and equivalent child-privacy frameworks are not applicable because the app is not marketed to or used by children themselves.</p><p>If you are a household member who has not consented to be included in camera or audio monitoring, contact the operator to request exclusion (camera angle adjustment, scheduling, or pausing the detector).</p><hr><h2>6. Data Retention</h2><div class="table-wrap"><table><thead><tr><th>Data</th><th>Retention</th><th>Where</th></tr></thead><tbody><tr><td>Live RTSP / audio</td><td>Not retained after detector processing unless an event triggers a clip</td><td>Local server, RAM</td></tr><tr><td>10-second event clips</td><td>7 days default (operator-configurable)</td><td>Local NVR disk</td></tr><tr><td>Detector state history</td><td>30 days default (operator-configurable)</td><td>Local SQLite</td></tr><tr><td>FCM device token</td><td>Until app uninstall or paired-device revocation</td><td>Google Firebase</td></tr><tr><td>External LLM frames</td><td>Per the LLM provider's own retention policy</td><td>Provider's infrastructure</td></tr><tr><td>Operator logs</td><td>14 days default (operator-configurable)</td><td>Local server</td></tr></tbody></table></div><hr><h2>7. International Transfers</h2><ul><li><strong>Operator's server:</strong> located wherever the operator chooses to host it. No data leaves that host unless an explicitly enabled integration (§3) sends it.</li><li><strong>Firebase / Google (FCM):</strong> The FCM service is operated by Google LLC and its subprocessors. Transfers to Google are governed by Google's Data Processing Addendum for Firebase. The operator acknowledges that FCM traffic may transit regions outside the EEA when Google routes it. Google's standard contractual clauses apply.</li><li><strong>External LLM provider:</strong> When enabled, frames are sent to the operator's chosen provider under that provider's own data-transfer regime.</li></ul><hr><h2>8. Your Rights (GDPR Articles 12–22)</h2><p>As a data subject you have the right to:</p><ul><li><strong>Access</strong> (Art. 15) — request a copy of data processed about you.</li><li><strong>Rectification</strong> (Art. 16) — correct inaccurate data.</li><li><strong>Erasure / "right to be forgotten"</strong> (Art. 17) — request deletion.</li><li><strong>Restriction</strong> (Art. 18) — request processing pause.</li><li><strong>Portability</strong> (Art. 20) — receive data in a machine-readable format.</li><li><strong>Object</strong> (Art. 21) — object to processing based on legitimate interest.</li><li><strong>Withdraw consent</strong> (Art. 7(3)) — where processing is consent-based (§3 integrations).</li><li><strong>Lodge a complaint</strong> (Art. 77) — with the supervisory authority of your habitual residence.</li></ul><p>Because the Babirum developer is not the data controller for end-user data, <strong>all of these requests must be addressed to the household operator</strong>, who is the only party holding the data. The developer can only help with the source code and integration contracts.</p><p>If you do not know who the operator is, uninstall the app — this revokes the FCM token and stops further push delivery to your device.</p><hr><h2>9. Security Measures</h2><ul><li><strong>Encryption in transit:</strong> TLS 1.2+ on all outbound HTTPS; WireGuard for any remote caregiver access; HLS over LAN for video.</li><li><strong>Encryption at rest:</strong> Optional LUKS on the operator's server (operator's choice); no persistent data on the mobile device beyond the FCM token and the app binary.</li><li><strong>Access control:</strong> Operator-only dashboard behind local credentials and optional two-factor via WireGuard pairing.</li><li><strong>Credential storage:</strong> API keys in <code>secrets/llm_api_key</code> (mode 0600, mounted at <code>/run/secrets/llm_api_key</code>).</li><li><strong>No third-party tracking SDKs</strong> are bundled.</li><li><strong>Vulnerability reporting:</strong> See <code>SECURITY.md</code>.</li></ul><hr><h2>10. Data Safety Form Summary (for Google Play)</h2><p>This section mirrors what is declared in Google Play Console under <strong>Data Safety</strong>.</p><ul><li><strong>Data collected:</strong></li><li>App info and performance → FCM device token only.</li><li>Device or other IDs → FCM device token only.</li><li>Personal info / Care logs (name, sex, feeding, diapering, sleep, growth) → Processed and stored exclusively on user's device and local household server; zero external transmission.</li><li><strong>Data shared with third parties:</strong> None.</li><li><strong>Data processing purposes:</strong> App functionality (real-time video and sound monitoring, care journaling, safety push delivery).</li><li><strong>Encryption in transit:</strong> Yes (TLS 1.2+, WireGuard).</li><li><strong>Encryption at rest:</strong> Sandboxed app-private storage on device; optional LUKS on server.</li><li><strong>Account deletion:</strong> Yes — clearing app data or uninstalling completely removes all local care logs, cached tokens, and profile data.</li><li><strong>User controls:</strong></li><li>Optional external LLM is opt-in and disabled by default.</li><li>Notification snapshots with camera pictures can be toggled on/off in Settings.</li><li><strong>Children:</strong> Not designed for or directed at children. Intended for adult parents and caregivers.</li><li><strong>Health:</strong> Not a medical device. Informational care log and safety monitoring only.</li><li><strong>Financial:</strong> No payments handled.</li><li><strong>Location:</strong> Not collected.</li><li><strong>Ads:</strong> None.</li></ul><hr><h2>11. Changes to This Policy</h2><p>Material changes (new integration, new data type, new third-party recipient) bump the effective date and are surfaced in the operator dashboard at next login. Operators are responsible for re-confirming and informing subjects as required by local law.</p><p>The current source of this policy is <code>docs/privacy.md</code> in the public Babirum repository. Operators may self-host a copy at their own URL; that self-hosted copy supersedes the source for that operator's users.</p><hr><h2>12. Jurisdiction</h2><p>This policy is written for compliance with EU GDPR and Google Play Store data-safety requirements. Operators and subjects in other jurisdictions should consult local counsel; the policy describes the data flows regardless of jurisdiction.</p><hr><p><em>This policy applies to the Babirum mobile app and the Babirum self-hosted server. The developer's contact for code or integration questions is the public issue tracker; for personal-data requests, contact the household operator.</em></p>
+    <footer>
+      Plain Markdown source: <a href="privacy.md">privacy.md</a>
+    </footer>
+  </main>
+</body>
+</html>
